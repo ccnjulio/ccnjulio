@@ -9,7 +9,7 @@ I use GitHub to document the Hack The Box labs, machines and challenges I comple
 
 ## 📂 Featured
 
-**[HTB-Writeups]([https://github.com/ccnjulio/HTB-Writeups](https://ccnjulio.github.io/HTB-Writeups/))**: write-ups of Hack The Box machines, organized by difficulty, covering enumeration, exploitation, privilege escalation and lessons learned.
+**![HTB-Writeups]([https://github.com/ccnjulio/HTB-Writeups](https://ccnjulio.github.io/HTB-Writeups/))**: write-ups of Hack The Box machines, organized by difficulty, covering enumeration, exploitation, privilege escalation and lessons learned.
 
 ## 🎯 Focus areas
 
